@@ -1,0 +1,26 @@
+{
+  "agent_name": "Data Ingestion Agent",
+  "agent_id": "699affbb04249f719456605c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "events": [
+      {
+        "event_id": "string",
+        "source": "string",
+        "event_type": "string",
+        "title": "string",
+        "author": "string",
+        "timestamp": "string",
+        "status": "string",
+        "metadata": "string",
+        "priority": "string"
+      }
+    ],
+    "total_events": "number",
+    "sources_queried": ["string"],
+    "ingestion_timestamp": "string",
+    "summary": "string"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "agent_name": "Guardrail Enforcer Agent",
+  "agent_id": "699affecc0cbb51ca94a8c2d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "scan_results": [
+      {
+        "field_path": "string",
+        "pii_type": "string",
+        "confidence_score": "number",
+        "action_taken": "string",
+        "original_snippet": "string",
+        "redacted_value": "string"
+      }
+    ],
+    "total_fields_scanned": "number",
+    "total_blocked": "number",
+    "total_passed": "number",
+    "scan_timestamp": "string",
+    "overall_risk_level": "string",
+    "audit_summary": "string"
+  }
+}

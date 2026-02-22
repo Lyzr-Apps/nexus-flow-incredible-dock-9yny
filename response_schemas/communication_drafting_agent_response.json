@@ -1,0 +1,54 @@
+{
+  "agent_name": "Communication Drafting Agent",
+  "agent_id": "699affed0c34abc4694aaafd",
+  "description": "Generates channel-appropriate digest summaries from dashboard state; produces CEO-level business impact summary, PM-level feature risk summary, and engineering-level technical blockers summary; outputs as editable draft for human approval.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "digests": [
+      {
+        "channel": "string",
+        "audience": "string",
+        "subject": "string",
+        "body": "string",
+        "tone": "string",
+        "key_highlights": [
+          "string"
+        ],
+        "action_items": [
+          "string"
+        ]
+      }
+    ],
+    "generated_at": "string",
+    "data_sources_used": [
+      "string"
+    ],
+    "draft_status": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "digests": [
+      {
+        "channel": "sample string",
+        "audience": "sample string",
+        "subject": "sample string",
+        "body": "sample string",
+        "tone": "sample string",
+        "key_highlights": [
+          "sample string"
+        ],
+        "action_items": [
+          "sample string"
+        ]
+      }
+    ],
+    "generated_at": "sample string",
+    "data_sources_used": [
+      "sample string"
+    ],
+    "draft_status": "sample string",
+    "summary": "sample string"
+  }
+}

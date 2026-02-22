@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "ops_intelligence_manager": {
+      "agent_id": "699affec09a8b146990501da",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": ["699affbb04249f719456605c", "699affa86bdd139cd6b4f181"]
+    },
+    "data_ingestion_agent": {
+      "agent_id": "699affbb04249f719456605c",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GITHUB_CREATE_AN_ISSUE_COMMENT", "SLACK_FETCH_CONVERSATION_HISTORY", "SLACK_FIND_CHANNELS", "SLACK_FIND_USERS"]
+    },
+    "risk_analysis_agent": {
+      "agent_id": "699affa86bdd139cd6b4f181",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "guardrail_enforcer_agent": {
+      "agent_id": "699affecc0cbb51ca94a8c2d",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "communication_drafting_agent": {
+      "agent_id": "699affed0c34abc4694aaafd",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  }
+}

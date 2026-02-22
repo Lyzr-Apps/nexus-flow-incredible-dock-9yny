@@ -1,0 +1,27 @@
+{
+  "agent_name": "Risk Analysis Agent",
+  "agent_id": "699affa86bdd139cd6b4f181",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "at_risk_items": [
+      {
+        "item_id": "string",
+        "title": "string",
+        "blockage_score": "number",
+        "estimated_delay_days": "number",
+        "critical_path_delta": "number",
+        "risk_level": "string",
+        "contributing_factors": ["string"],
+        "recommended_actions": ["string"],
+        "assigned_to": "string",
+        "sprint": "string"
+      }
+    ],
+    "overall_health_score": "number",
+    "velocity_trend": "string",
+    "sprint_completion_forecast": "string",
+    "analysis_summary": "string"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Communication Drafting Agent",
+  "agent_id": "699affed0c34abc4694aaafd",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "digests": [
+      {
+        "channel": "string",
+        "audience": "string",
+        "subject": "string",
+        "body": "string",
+        "tone": "string",
+        "key_highlights": ["string"],
+        "action_items": ["string"]
+      }
+    ],
+    "generated_at": "string",
+    "data_sources_used": ["string"],
+    "draft_status": "string",
+    "summary": "string"
+  }
+}

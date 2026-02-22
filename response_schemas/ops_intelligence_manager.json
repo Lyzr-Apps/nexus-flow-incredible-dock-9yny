@@ -1,0 +1,49 @@
+{
+  "agent_name": "Ops Intelligence Manager",
+  "agent_id": "699affec09a8b146990501da",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "dashboard_state": {
+      "overall_health": "number",
+      "active_risks": "number",
+      "total_events_processed": "number",
+      "velocity_trend": "string",
+      "sprint_status": "string",
+      "last_updated": "string"
+    },
+    "risk_items": [
+      {
+        "item_id": "string",
+        "title": "string",
+        "blockage_score": "number",
+        "estimated_delay_days": "number",
+        "risk_level": "string",
+        "contributing_factors": ["string"],
+        "recommended_actions": ["string"],
+        "assigned_to": "string"
+      }
+    ],
+    "ingested_events": [
+      {
+        "event_id": "string",
+        "source": "string",
+        "event_type": "string",
+        "title": "string",
+        "author": "string",
+        "timestamp": "string",
+        "status": "string"
+      }
+    ],
+    "dependency_graph": [
+      {
+        "from_item": "string",
+        "to_item": "string",
+        "dependency_type": "string",
+        "strength": "string"
+      }
+    ],
+    "executive_summary": "string"
+  }
+}

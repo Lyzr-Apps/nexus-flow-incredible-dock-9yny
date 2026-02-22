@@ -1,0 +1,100 @@
+{
+  "agent_name": "Ops Intelligence Manager",
+  "agent_id": "699affec09a8b146990501da",
+  "description": "Coordinates data ingestion and risk analysis sub-agents, aggregates results into unified dashboard state including risk scores, dependency graph, and velocity trends for NexusFlow engineering operations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "dashboard_state": {
+      "overall_health": "number",
+      "active_risks": "number",
+      "total_events_processed": "number",
+      "velocity_trend": "string",
+      "sprint_status": "string",
+      "last_updated": "string"
+    },
+    "risk_items": [
+      {
+        "item_id": "string",
+        "title": "string",
+        "blockage_score": "number",
+        "estimated_delay_days": "number",
+        "risk_level": "string",
+        "contributing_factors": [
+          "string"
+        ],
+        "recommended_actions": [
+          "string"
+        ],
+        "assigned_to": "string"
+      }
+    ],
+    "ingested_events": [
+      {
+        "event_id": "string",
+        "source": "string",
+        "event_type": "string",
+        "title": "string",
+        "author": "string",
+        "timestamp": "string",
+        "status": "string"
+      }
+    ],
+    "dependency_graph": [
+      {
+        "from_item": "string",
+        "to_item": "string",
+        "dependency_type": "string",
+        "strength": "string"
+      }
+    ],
+    "executive_summary": "string"
+  },
+  "example_response": {
+    "dashboard_state": {
+      "overall_health": 0,
+      "active_risks": 0,
+      "total_events_processed": 0,
+      "velocity_trend": "sample string",
+      "sprint_status": "sample string",
+      "last_updated": "sample string"
+    },
+    "risk_items": [
+      {
+        "item_id": "sample string",
+        "title": "sample string",
+        "blockage_score": 0,
+        "estimated_delay_days": 0,
+        "risk_level": "sample string",
+        "contributing_factors": [
+          "sample string"
+        ],
+        "recommended_actions": [
+          "sample string"
+        ],
+        "assigned_to": "sample string"
+      }
+    ],
+    "ingested_events": [
+      {
+        "event_id": "sample string",
+        "source": "sample string",
+        "event_type": "sample string",
+        "title": "sample string",
+        "author": "sample string",
+        "timestamp": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "dependency_graph": [
+      {
+        "from_item": "sample string",
+        "to_item": "sample string",
+        "dependency_type": "sample string",
+        "strength": "sample string"
+      }
+    ],
+    "executive_summary": "sample string"
+  }
+}
